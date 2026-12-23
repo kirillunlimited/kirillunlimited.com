@@ -221,11 +221,17 @@ li {
   background: color-mix(in srgb, var(--accent-color) 8%, transparent);
 }
 
+/* Intro line for the links: keeps the usual gap above, sits closer to the links below */
+.main .contact {
+  margin-top: 0;
+  margin-bottom: calc(var(--text-margin) / 2);
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25em 0.75em;
-  margin-top: 1.5em;
+  margin-top: 0;
 }
 
 /* Dot separator (empty alt text keeps it out of screen readers) */
